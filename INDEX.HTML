@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style World</title>
+    <link rel="stylesheet" href="STYLES.CSS">
+</head>
+<body>
+
+    <!-- NEW 1: Login Modal on Entry -->
+    <div id="loginModal" class="modal entry-modal">
+        <div class="modal-content">
+            <h2 style="color: #0b486b; margin-bottom: 20px;">Welcome to Style World</h2>
+            <p style="margin-bottom: 15px;">Please log in to continue</p>
+            <form id="login-form">
+                <input type="text" placeholder="User ID" class="form-input" required>
+                <input type="password" placeholder="Password" class="form-input" required>
+                <button type="submit" class="btn" style="width: 100%;">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- NEW 2: Side Thank You Animation -->
+    <div class="side-thankyou pulse-animation">
+        <span>🙏 Thank you for visiting!</span>
+    </div>
+
+    <!-- Standard Header / Welcome Section -->
+    <header class="top-header">
+        <img src="logo.jpeg" alt="Style World Logo" class="medium-logo animate-pop">
+        <div class="header-text">
+            <h1 class="small-welcome animate-slide-up">Thank you for coming to our website!</h1>
+            <h2 class="animate-slide-up delay-1">Welcome to STYLE WORLD</h2>
+            <p class="animate-slide-up delay-2">Apparel | Gadgets | Everyday</p>
+        </div>
+    </header>
+
+    <!-- Hyperlinks for Special Report AND New Sell Feature -->
+    <div class="special-report-section section">
+        <a href="#" id="bengali-article-link" class="btn report-btn">📖 Read Special Report: E-commerce & Gadgets</a>
+        <!-- NEW 4: Sell Item Hyperlink -->
+        <a href="#" id="sell-item-link" class="btn report-btn sell-btn-color">♻️ Sell Your Old Items</a>
+    </div>
+
+    <!-- Product Catalog Section with Categories -->
+    <section id="shop" class="section">
+        <h2 class="section-title">Our Exclusive Products</h2>
+        
+        <!-- Category Filter Buttons -->
+        <div class="category-filters">
+            <button class="filter-btn active" data-filter="all">All Items</button>
+            <button class="filter-btn" data-filter="audio">Audio</button>
+            <button class="filter-btn" data-filter="wearables">Wearables</button>
+            <button class="filter-btn" data-filter="apparel">Apparel</button>
+            <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+
+        <!-- Products will be injected here via JavaScript -->
+        <div id="product-grid" class="product-grid"></div>
+
+        <!-- NEW 3: View All Button -->
+        <div class="view-all-container">
+            <button id="view-all-btn" class="btn view-all-btn">View All Products</button>
+        </div>
+
+        <!-- NEW 4: Request Item Comment Box -->
+        <div class="request-box scroll-animate">
+            <h3 style="color: #0b486b; margin-bottom: 10px;">Looking for something else?</h3>
+            <p>Upload a picture and your expected price, and we will try to stock it!</p>
+            <form id="request-item-form" class="inline-form">
+                <input type="file" accept="image/*" class="form-input file-input" required>
+                <input type="number" placeholder="Expected Price (₹)" class="form-input" required>
+                <button type="submit" class="btn">Submit Request</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Animated "Live TV" Article Section -->
+    <section id="article" class="section dark-bg">
+        <h2 class="section-title" style="color: #4CAF50;">Live TV: Environmental Plea</h2>
+        <div class="tv-frame scroll-animate">
+            <div class="tv-screen">
+                <div class="scrolling-text">
+                    <h2 class="article-title">THE Silent Echoes OF Tomorrow</h2>
+                    <h3 class="article-subtitle">A Plea for Our Planet, Our Wildlife, and the Generations Yet Unborn</h3>
+                    
+                    <p><strong>I. The Scarred Earth: Deforestation & The Stolen Future</strong></p>
+                    <p>Every single day, millions of ancient trees are ruthlessly felled to feed human greed. Forests are not just collections of wood; they are the very lungs of our planet.</p>
+                    <ul>
+                        <li><strong>The Cruel Reality:</strong> We are breathing oxygen today because generations before us left forests standing.</li>
+                        <li><strong>The Looming Threat:</strong> By stripping the Earth green, we are leaving behind a barren, suffocating wasteland for our children.</li>
+                    </ul>
+                    
+                    <!-- Planet Sticker Image -->
+                    <div class="article-image-container">
+                        <img src="planet-sticker.jpeg" alt="Protecting our Earth" class="article-img">
+                    </div>
+
+                    <p><strong>II. Squandering the Finite: The Exhaustion of Resources</strong></p>
+                    <p>We behave as though the Earth's treasures are infinite. From fossil fuels to fresh water, human consumption has turned into absolute depletion. If the current trajectory continues, the next generation will inherit a depleted planet.</p>
+                    <p><em>+ Let us heal the earth, before the silence becomes permanent. +</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feedback Form -->
+        <div class="feedback-section scroll-animate">
+            <h3>Leave Your Feedback on this Article</h3>
+            <form id="feedback-form">
+                <label for="rating">Rate this article:</label>
+                <select id="rating" class="form-input" required>
+                    <option value="5">⭐⭐⭐⭐⭐ - Excellent</option>
+                    <option value="4">⭐⭐⭐⭐ - Good</option>
+                    <option value="3">⭐⭐⭐ - Average</option>
+                    <option value="2">⭐⭐ - Poor</option>
+                    <option value="1">⭐ - Terrible</option>
+                </select>
+                <textarea placeholder="Write your thoughts here..." class="form-input" required rows="4"></textarea>
+                <button type="submit" class="btn">Submit Feedback</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- NEW 6 & 7: About Me & Special Thanks Section -->
+    <section class="section about-thanks-section scroll-animate">
+        <h2 class="section-title">Project Credits & Information</h2>
+        <div class="credits-grid">
+            
+            <!-- About Me Box -->
+            <div class="credit-card">
+                <img src="ABOUTME.jpeg" alt="Amalesh Ghoshal" class="about-img">
+                <h3 class="credit-header">About Me</h3>
+                <div class="tv-screen mini-tv">
+                    <div class="scrolling-text">
+                        <p><strong>Name:</strong> Amalesh Ghoshal</p>
+                        <p><strong>Home Location:</strong> Raghunathpur</p>
+                        <p><strong>College:</strong> Sir Gurudas Mahavidyalaya</p>
+                        <br>
+                        <p style="color: #ff4d4d; font-weight: bold;">⚠️ Disclaimer:</p>
+                        <p>This website is made only for project purposes. Nothing on this website has any resemblance to reality and no one will take this website seriously.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Special Thanks Box -->
+            <div class="credit-card">
+                <h3 class="credit-header">Special Thanks</h3>
+                <div class="tv-screen mini-tv">
+                    <div class="scrolling-text animated-colors">
+                        <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Special Thanks To:</h2>
+                        <h3 style="font-size: 2rem;">🌟 Ishan Banerjee 🌟</h3>
+                        <br><br>
+                        <h3 style="font-size: 2rem;">💻 A Technologies 💻</h3>
+                        <br><br>
+                        <p>For your incredible support and inspiration!</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ALL MODALS BELOW -->
+
+    <!-- Bengali Article Modal -->
+    <div id="bengaliModal" class="modal">
+        <div class="modal-content large-modal">
+            <span class="close-btn bengali-close">&times;</span>
+            <h2 style="color: #0b486b; margin-bottom: 10px;">Special Report</h2>
+            <div class="tv-screen" style="height: 400px;">
+                <div class="scrolling-text">
+                    <h2 class="article-title" style="color: #f56217;">আধুনিক মানব জীবনে ই-কমার্স ও গ্যাজেটের প্রয়োজনীয়তা</h2>
+                    <h3 class="article-subtitle">একবিংশ শতাব্দীর ডিজিটাল রূপান্তর ও দৈনন্দিন জীবনযাত্রার অপরিহার্য অনুষঙ্গ</h3>
+                    
+                    <p>প্রযুক্তির অভূতপূর্ব অগ্রগতির এই যুগে মানব জীবন এখন ডিজিটাল কাঠামোর সাথে ওতপ্রোতভাবে জড়িয়ে গেছে। এর মধ্যে দুটি উপাদান আমাদের দৈনন্দিন জীবনযাত্রাকে সবচেয়ে বেশি প্রভাবিত করেছে-একটি হলো 'ই-কমার্স' (E-commerce) এবং অন্যটি হলো 'আধুনিক গ্যাজেট' (Modern Gadgets)।</p>
+                    
+                    <p><strong>১. সময়ের সাশ্রয় এবং দৈনন্দিন কেনাকাটায় স্বাচ্ছন্দ্য</strong><br>
+                    ই-কমার্সের সবচেয়ে বড় সুবিধা হলো এটি মানুষের অমূল্য সময় বাঁচিয়ে দেয়। কাঁচাবাজার, পোশাক, ওষুধ থেকে শুরু করে ইলেকট্রনিক্স পণ্য-সবকিছুই এখন এক ক্লিকে ঘরের দরজায় চলে আসে।</p>
+                    
+                    <p><strong>২. বৈশ্বিক যোগাযোগ ও কর্মক্ষেত্রের আধুনিকায়ন</strong><br>
+                    স্মার্টফোন, হাই-স্পিড রাউটার, ওয়েবক্যাম এবং স্মার্ট ওয়াচের মতো গ্যাজেটগুলো মানুষের যোগাযোগের সীমানাকে বিশ্বব্যাপী বিস্তৃত করেছে।</p>
+                    
+                    <p><strong>৩. শিক্ষা ব্যবস্থায় বৈপ্লবিক পরিবর্তন</strong><br>
+                    ট্যাবলেট, ই-রিডার এবং ল্যাপটপ এখন শিক্ষার্থীদের প্রধান শিক্ষণ সামগ্রী হয়ে উঠেছে। যেকোনো কঠিন বিষয়ের সমাধান, অনলাইন লাইব্রেরি অ্যাক্সেস বা দূরশিক্ষণ কোর্সে অংশ নিতে এই গ্যাজেটগুলো অপরিহার্য।</p>
+
+                    <p><strong>৪. স্বাস্থ্য সচেতনতা ও ফিটনেস ট্র্যাকিং</strong><br>
+                    আধুনিক পরিধানযোগ্য গ্যাজেট যেমন-স্মার্টব্যান্ড বা স্মার্টওয়াচ মানুষের স্বাস্থ্য সুরক্ষায় নতুন মাত্রা যোগ করেছে। এগুলো সার্বক্ষণিক হৃদস্পন্দন, রক্তে অক্সিজেনের মাত্রা, ঘুমের পরিমাণ এবং দৈনিক হাঁটাচলার হিসাব রাখে।</p>
+
+                    <p><strong>৫. অর্থনৈতিক স্বনির্ভরতা ও নতুন উদ্যোক্তা তৈরি</strong><br>
+                    ই-কমার্স সাধারণ মানুষের জন্য ব্যবসার এক বিশাল দিগন্ত উন্মোচন করেছে। একটি স্মার্টফোন এবং ইন্টারনেট সংযোগ থাকলেই যেকোনো ব্যক্তি ঘরে বসেই ক্ষুদ্র বা মাঝারি ব্যবসা শুরু করতে পারছেন।</p>
+                    
+                    <p><em>উপসংহার:</em> পরিশেষে বলা যায়, আধুনিক মানব জীবনে ই-কমার্স এবং গ্যাজেটের প্রয়োজনীয়তা অনস্বীকার্য। এটি আমাদের জীবনকে করেছে গতিময়, উন্নত এবং আরামদায়ক।</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NEW 5: Sell Item Modal -->
+    <div id="sellModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn sell-close">&times;</span>
+            <h2 style="color: #0b486b; margin-bottom: 10px;">Sell Your Old Item</h2>
+            <p style="margin-bottom: 15px;">Fill out the criteria below to list your item on our website.</p>
+            <form id="sell-item-form">
+                <label style="text-align: left; display: block; margin-top: 10px;">1. Item Picture:</label>
+                <input type="file" accept="image/*" class="form-input" required>
+                
+                <label style="text-align: left; display: block; margin-top: 10px;">2. Expected Price (₹):</label>
+                <input type="number" placeholder="Enter Amount" class="form-input" required>
+                
+                <label style="text-align: left; display: block; margin-top: 10px;">3. Contact Number:</label>
+                <input type="tel" placeholder="Your Phone Number" class="form-input" required>
+                
+                <label style="text-align: left; display: block; margin-top: 10px;">4. Location:</label>
+                <input type="text" placeholder="Your City/Address" class="form-input" required>
+                
+                <label style="text-align: left; display: block; margin-top: 10px;">5. Email ID:</label>
+                <input type="email" placeholder="Your Email" class="form-input" required>
+                
+                <button type="submit" class="btn" style="width: 100%; margin-top: 15px;">Submit for Review</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Payment Modal (Hidden by default, unchanged) -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn payment-close">&times;</span>
+            <h2>Complete Your Purchase</h2>
+            <p>Scan the QR code below to make a secure payment.</p>
+            <img src="qr-code.png" alt="QR Code for Payment" class="modal-qr">
+            <p class="upi-text"><strong>UPI ID:</strong> amaleshghoshal509-1@okaxis</p>
+            <a href="upi://pay?pa=amaleshghoshal509-1@okaxis&pn=Amalesh%20Ghoshal&cu=INR" class="btn upi-btn" id="payment-link">Click Here to Pay via UPI</a>
+            <p id="thank-you-msg" class="hidden-msg">Thank you for contacting me!</p>
+        </div>
+    </div>
+
+    <!-- Footer & Contact Details -->
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <h3>Contact STYLE WORLD</h3>
+            <p><strong>Location:</strong> GJVC+8MJ Raghunathpur, West Bengal, India</p>
+            <p><strong>Phone:</strong> <a href="tel:+918768936517">8768936517</a> | <a href="tel:+917076119809">7076119809</a></p>
+            <p><strong>Email:</strong> <a href="mailto:amaleshroy015@gmail.com">amaleshroy015@gmail.com</a></p>
+            <p>&copy; 2026 Style World. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="SCRIPT.JS"></script>
+</body>
+</html>
